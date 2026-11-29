@@ -22,19 +22,19 @@ To analyze customer shopping behavior and generate meaningful insights that supp
 ## Dashboard Preview
 ![Customer Behavior Dashboard](Customer%20Behavior%20Dashboard.png)
 
-Customer Behavior Analysis
+## Project Overview
 
-Project Overview
+This project focuses on analyzing customer shopping behavior to identify purchasing trends, customer preferences, and spending patterns.
 
-An interactive Power BI dashboard designed to analyze customer shopping behavior, purchasing patterns, category preferences, and customer demographics. The project uses Python, SQL, and Power BI to transform raw customer data into meaningful business insights.
+The dashboard provides an interactive view of customer behavior through key metrics and visualizations.
 
-Key Performance Indicators (KPIs)
+## Key Performance Indicators (KPIs)
 
-- Total Number of Customers: 3.9K
+- Total Customers: 3.9K
 - Average Purchase Amount: $59.76
 - Average Review Rating: 3.75
 
-Analysis Performed
+## Analysis
 
 - Customer Subscription Status Analysis
 - Customer Gender Analysis
@@ -42,29 +42,40 @@ Analysis Performed
 - Sales by Category
 - Revenue by Age Group
 - Sales by Age Group
-- Shopping Type Analysis
+- Customer Shopping Type Analysis
 
-Dashboard Filters
-
-- Subscription Status
-- Gender
-- Category
-- Shopping Type
-
-Tools & Technologies
+## Tools & Technologies
 
 - Python (Pandas)
 - MySQL
 - Microsoft Power BI
 - Jupyter Notebook
+- Data Visualization
+- Data Analysis
 
-Project Objective
+## Dashboard Features
 
-To analyze customer shopping behavior, identify purchasing trends, understand customer preferences, and generate meaningful insights that support better business decision-making.
+- Interactive filters
+- KPI cards
+- Customer subscription status chart
+- Revenue by category chart
+- Sales by category chart
+- Revenue by age group chart
+- Sales by age group chart
+- Customer demographic analysis
 
-Dashboard Preview
+## Project Files
 
-Customer Behavior Dashboard
+- customer_behavior_analysis.ipynb
+- customer_behavior_analysis.sql
+- customer_behavior_dashboard.pbix
+- customer_shopping_behavior.csv
+- Customer Behavior Dashboard.png
 
-Author
+## Project Objective
+
+To analyze customer shopping behavior, understand purchasing patterns, identify customer preferences, and generate meaningful business insights that support better business decision-making.
+
+## Author
+
 Tharun Kumar
